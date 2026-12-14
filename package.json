@@ -1,0 +1,13 @@
+{
+  "name": "my-news-public",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=25"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "news": "node src/cli.ts",
+    "start": "node src/local-runtime.ts"
+  }
+}

@@ -1,0 +1,26 @@
+# Local data, credentials and key material
+.data/
+.cache/
+.tmp/
+.env*
+secrets*
+*.db*
+*.sqlite*
+*.pem
+*.key
+*.p12
+*.csr
+*.crt
+*.srl
+*service-account*.json
+*serviceAccount*.json
+pairing-code.txt
+web/config.js
+
+# Development artifacts
+node_modules/
+coverage/
+dist/
+*.log
+.DS_Store
+.vercel/
